@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Tambah Kamar</title>
+</head>
+<body>
+
+    <h2>Test Tambah Kamar KOSTARA</h2>
+
+    <form action="tambah_kamar.php" method="POST">
+
+        <input type="text" name="nomor_kamar"
+            placeholder="Nomor Kamar" required>
+        <br><br>
+
+        <input type="text" name="tipe_kamar"
+            placeholder="Tipe Kamar" required>
+        <br><br>
+
+        <input type="number" name="harga_per_bulan"
+            placeholder="Harga per Bulan" required>
+        <br><br>
+
+        <textarea name="fasilitas"
+            placeholder="Fasilitas Kamar"></textarea>
+        <br><br>
+
+        <select name="status_kamar">
+            <option value="Tersedia">Tersedia</option>
+            <option value="Terisi">Terisi</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Tambah Kamar</button>
+
+    </form>
+
+</body>
+</html>

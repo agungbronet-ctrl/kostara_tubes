@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Ubah Pembayaran KOSTARA</title>
+</head>
+<body>
+
+    <h2>Ubah Pembayaran KOSTARA</h2>
+
+    <form action="ubah_pembayaran.php" method="POST">
+
+        ID Pembayaran:<br>
+        <input type="number" name="id_pembayaran" required>
+        <br><br>
+
+        ID Penghuni:<br>
+        <input type="number" name="id_penghuni" required>
+        <br><br>
+
+        Tanggal Bayar:<br>
+        <input type="date" name="tanggal_bayar">
+        <br><br>
+
+        Bulan Bayar:<br>
+        <input type="text" name="bulan_bayar" required>
+        <br><br>
+
+        Jumlah Bayar:<br>
+        <input type="number" name="jumlah_bayar"
+            min="1" step="0.01" required>
+        <br><br>
+
+        Metode Pembayaran:<br>
+        <select name="metode_pembayaran">
+            <option value="">Pilih Metode</option>
+            <option value="Tunai">Tunai</option>
+            <option value="Transfer">Transfer</option>
+        </select>
+        <br><br>
+
+        Status Pembayaran:<br>
+        <select name="status_pembayaran" required>
+            <option value="Belum Lunas">Belum Lunas</option>
+            <option value="Lunas">Lunas</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Ubah Pembayaran</button>
+
+    </form>
+
+</body>
+</html>

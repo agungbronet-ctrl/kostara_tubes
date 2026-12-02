@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Ubah Penghuni</title>
+</head>
+<body>
+
+    <h2>Test Ubah Penghuni KOSTARA</h2>
+
+    <form action="ubah_penghuni.php" method="POST">
+
+        <label>ID Penghuni:</label>
+        <input type="number" name="id_penghuni" required>
+        <br><br>
+
+        <label>ID Kamar:</label>
+        <input type="number" name="id_kamar">
+        <br><br>
+
+        <label>Nama Penghuni:</label>
+        <input type="text" name="nama_penghuni" required>
+        <br><br>
+
+        <label>Nomor HP:</label>
+        <input type="text" name="no_hp" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email">
+        <br><br>
+
+        <label>Alamat Asal:</label>
+        <textarea name="alamat_asal"></textarea>
+        <br><br>
+
+        <label>Tanggal Masuk:</label>
+        <input type="date" name="tanggal_masuk" required>
+        <br><br>
+
+        <label>Status Penghuni:</label>
+        <select name="status_penghuni">
+            <option value="Aktif">Aktif</option>
+            <option value="Tidak Aktif">Tidak Aktif</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Ubah Penghuni</button>
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Tambah Pembayaran</title>
+</head>
+<body>
+
+    <h2>Tambah Pembayaran KOSTARA</h2>
+
+    <form action="tambah_pembayaran.php" method="POST">
+
+        <label>ID Penghuni:</label><br>
+        <input type="number" name="id_penghuni" required><br><br>
+
+        <label>Tanggal Bayar:</label><br>
+        <input type="date" name="tanggal_bayar"><br><br>
+
+        <label>Bulan Bayar:</label><br>
+        <input type="text" name="bulan_bayar"
+            placeholder="Contoh: November 2026" required><br><br>
+
+        <label>Jumlah Bayar:</label><br>
+        <input type="number" name="jumlah_bayar"
+            min="1" step="0.01" required><br><br>
+
+        <label>Metode Pembayaran:</label><br>
+        <select name="metode_pembayaran">
+            <option value="">Pilih Metode</option>
+            <option value="Tunai">Tunai</option>
+            <option value="Transfer">Transfer</option>
+        </select><br><br>
+
+        <label>Status Pembayaran:</label><br>
+        <select name="status_pembayaran" required>
+            <option value="Belum Lunas">Belum Lunas</option>
+            <option value="Lunas">Lunas</option>
+        </select><br><br>
+
+        <button type="submit">Simpan Pembayaran</button>
+
+    </form>
+
+</body>
+</html>
